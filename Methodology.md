@@ -6,8 +6,8 @@
 
 - I used a CSV file named cars.csv for my investigation.
 - The dataset contains information about 32 different vehicles, including horsepower, engine displacement, number of cylinders, and miles per gallon (MPG).
-- Original dataset download link: https://corgis-edu.github.io/corgis/csv/cars/?utm_source
-
+- Original dataset download link: https://gist.github.com/seankross/a412dfbd88b3db70b74b
+  
 ## Data Preparation/Cleaning
 
 - I loaded the CSV file into my Jupyter Notebook using Python.
