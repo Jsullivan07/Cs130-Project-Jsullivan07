@@ -37,6 +37,6 @@ One limitation of this investigation is that the dataset contains only 32 vehicl
 ## Project Files
 
 - [Jupyter Notebook](analysis.ipynb)
-- [Methodology](methodology.md)
+- [Methodology](Methodology.md)
 - [Original Dataset](cars.csv)
 - [Research Ideas](ideas.md)
